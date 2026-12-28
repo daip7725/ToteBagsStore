@@ -1,0 +1,31 @@
+<!-- CARRITO LATERAL -->
+  <dialog class="cart-drawer" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart__inner">
+      <header class="cart__head">
+        <div>
+          <h2 class="cart__title" id="cart-title">Tu pedido</h2>
+          <p class="caption" id="cart-count-label">0 unidades</p>
+        </div>
+        <button class="modal__close modal__close--static" type="button" data-close="cart-dialog" aria-label="Cerrar carrito">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 2l12 12M14 2L2 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+
+      <div class="cart__body" id="cart-body"></div>
+
+      <footer class="cart__foot">
+        <div class="cart__note" id="cart-custom-note" hidden>
+          Uno de tus bolsos es personalizado: adjunta tu archivo de diseño en el chat de WhatsApp.
+        </div>
+        <div class="cart__note" id="cart-persist-note" hidden>
+          No pudimos guardar el carrito en este navegador; se conservará mientras la página siga abierta.
+        </div>
+        <div class="cart__total-row">
+          <span class="cart__total-label">Subtotal</span>
+          <strong class="cart__total-value" id="cart-subtotal">$0 COP</strong>
+        </div>
+        <p class="caption cart__fineprint">Precios en pesos colombianos (COP). El pedido se confirma por WhatsApp.</p>
+        <button class="btn btn-clay btn-block" id="cart-checkout" type="button" disabled>Comprar por WhatsApp</button>
+      </footer>
+    </div>
+  </dialog>

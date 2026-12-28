@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <g id="frond">
+      <path d="M0 0 C70 -86 200 -92 304 -12 C214 -42 110 -30 0 20 Z" fill="currentColor"/>
+      <path d="M16 4 C100 -40 196 -50 282 -18" fill="none" stroke="#F8EEDC" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="crown">
+      <g transform="rotate(-198) scale(.95)"><use href="#frond" color="#234A3D"/></g>
+      <g transform="rotate(-158) scale(1.04)"><use href="#frond" color="#234A3D"/></g>
+      <g transform="rotate(-120) scale(1.08)"><use href="#frond" color="#3E6B57"/></g>
+      <g transform="rotate(-82) scale(.94)"><use href="#frond" color="#234A3D"/></g>
+      <g transform="rotate(-44) scale(1.02)"><use href="#frond" color="#3E6B57"/></g>
+      <g transform="rotate(-8) scale(.96)"><use href="#frond" color="#234A3D"/></g>
+      <g transform="rotate(26) scale(.9)"><use href="#frond" color="#234A3D"/></g>
+      <circle r="24" fill="#6B452F"/>
+      <circle r="11" fill="#DDA53C"/>
+    </g>
+    <g id="bird">
+      <path d="M-32 0 Q-16 -26 0 0 Q16 -26 32 0" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- sun -->
+  <circle cx="500" cy="370" r="200" fill="#DDA53C"/>
+  <circle cx="500" cy="370" r="224" fill="none" stroke="#C4603C" stroke-width="10"/>
+  <circle cx="500" cy="370" r="176" fill="none" stroke="#F8EEDC" stroke-width="7" stroke-dasharray="10 22" stroke-linecap="round"/>
+
+  <!-- birds -->
+  <g transform="translate(160 180) scale(1.1)"><use href="#bird" color="#C4603C"/></g>
+  <g transform="translate(230 110) scale(.75)"><use href="#bird" color="#6B452F"/></g>
+  <g transform="translate(834 190) scale(.95)"><use href="#bird" color="#C4603C"/></g>
+  <g transform="translate(782 118) scale(.65)"><use href="#bird" color="#6B452F"/></g>
+
+  <!-- far mountains -->
+  <path d="M20 760 L170 650 L320 738 L500 610 L690 728 L842 650 L980 752 L980 900 L20 900 Z" fill="#D9825F"/>
+  <path d="M20 792 L140 730 L300 802 L500 690 L700 800 L870 735 L980 790 L980 930 L20 930 Z" fill="#234A3D"/>
+
+  <!-- trunks -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M352 890 C346 800 336 640 330 498" stroke="#234A3D" stroke-width="20"/>
+    <path d="M352 890 C346 800 336 640 330 498" stroke="#F8EEDC" stroke-width="20" stroke-dasharray="4 44"/>
+    <path d="M654 890 C662 780 676 610 686 460" stroke="#234A3D" stroke-width="20"/>
+    <path d="M654 890 C662 780 676 610 686 460" stroke="#F8EEDC" stroke-width="20" stroke-dasharray="4 44"/>
+    <path d="M500 902 C495 770 505 560 500 366" stroke="#234A3D" stroke-width="26"/>
+    <path d="M500 902 C495 770 505 560 500 366" stroke="#F8EEDC" stroke-width="26" stroke-dasharray="5 48"/>
+  </g>
+
+  <!-- palm crowns -->
+  <g transform="translate(330 500) scale(.72)"><use href="#crown"/></g>
+  <g transform="translate(686 462) scale(.78)"><use href="#crown"/></g>
+  <g transform="translate(500 368) scale(.94)"><use href="#crown"/></g>
+
+  <!-- front hills -->
+  <path d="M20 860 C200 800 310 880 500 850 C700 820 820 880 980 836 L980 950 L20 950 Z" fill="#6B452F"/>
+  <path d="M20 894 C220 846 330 914 520 884 C710 854 830 910 980 876" fill="none" stroke="#DDA53C" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 24"/>
+  <path d="M20 924 C190 884 350 940 530 914 C730 884 840 934 980 904" fill="none" stroke="#F8EEDC" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 30"/>
+
+  <!-- small stars -->
+  <g fill="#6B452F">
+    <circle cx="118" cy="322" r="8"/>
+    <circle cx="895" cy="318" r="8"/>
+  </g>
+  <g fill="#F8EEDC">
+    <circle cx="94" cy="520" r="6"/>
+    <circle cx="916" cy="520" r="6"/>
+  </g>
+</svg>

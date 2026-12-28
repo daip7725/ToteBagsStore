@@ -1,0 +1,48 @@
+---
+import { products, collections, colors, sizes, doorImage, bagImage, designImage, asset } from "../data/catalog.js";
+---
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="footer__logo" href="#top">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="M2 2h12v9a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V2Z" fill="currentColor"/>
+              <path d="M5 5V3.6a3 3 0 0 1 6 0V5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            ToteBags
+          </a>
+          <p class="footer__tagline">Diseñadas y confeccionadas en Colombia con materiales colombianos.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Explorar">
+          <h3>Explorar</h3>
+          <ul>
+            <li><a href="#colecciones">Colecciones</a></li>
+            <li><a href="#disena">Diseña tu ToteBag</a></li>
+            <li><a href="#origen">Origen</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Colecciones">
+          <h3>Colecciones</h3>
+          <ul>
+            {collections.map((c) => <li><button class="footer__link" type="button" data-filter-link={c.id}>{c.name}</button></li>)}
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Pedidos">
+          <h3>Pedidos</h3>
+          <ul>
+            <li><button class="footer__link" type="button" id="footer-cart">Ver mi carrito</button></li>
+            <li><a href="#colecciones" id="footer-whatsapp" target="_blank" rel="noopener">Pedir por WhatsApp</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 ToteBags. Hecho en Colombia.</span>
+        <span>Precios en pesos colombianos (COP).</span>
+      </div>
+    </div>
+  </footer>

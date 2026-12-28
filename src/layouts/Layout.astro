@@ -1,0 +1,19 @@
+---
+import "../styles/global.css";
+import { asset } from "../data/catalog.js";
+const { title, description } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta name="theme-color" content="#f0eee6">
+  <link rel="icon" href={asset("favicon.svg")} type="image/svg+xml">
+</head>
+<body id="top">
+  <slot />
+</body>
+</html>

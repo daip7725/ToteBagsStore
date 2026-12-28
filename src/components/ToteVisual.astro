@@ -1,0 +1,12 @@
+---
+import { doorImage, bagImage, designImage } from "../data/catalog.js";
+const { product, color, lazy = false } = Astro.props;
+const loading = lazy ? "lazy" : undefined;
+const size = { width: 1200, height: 1500, alt: "", decoding: "async" };
+---
+<span class="tote-visual" style={`--bag:${color};--tote-mask:url('${bagImage(product.collection)}')`} data-collection={product.collection} aria-hidden="true">
+  <img class="tote-visual__door" src={doorImage(product.collection)} loading={loading} {...size}>
+  <img class="tote-visual__base" src={bagImage(product.collection)} loading={loading} {...size}>
+  <span class="tote-visual__tint" aria-hidden="true"></span>
+  <img class="tote-visual__design" src={designImage(product)} loading={loading} {...size}>
+</span>

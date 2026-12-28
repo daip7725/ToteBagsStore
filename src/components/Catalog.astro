@@ -1,0 +1,32 @@
+---
+import { products, collections, colors, sizes, doorImage, bagImage, designImage, asset } from "../data/catalog.js";
+import ProductCard from "./ProductCard.astro";
+---
+<!-- CATÁLOGO -->
+    <section class="section catalog" id="colecciones" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <p class="kicker">01 — Catálogo</p>
+            <h2 class="display" id="catalog-title">Colecciones disponibles</h2>
+          </div>
+          <div class="section-head__aside">
+            <p class="lede">
+              Cada diseño está disponible en tres tallas y cinco colores de tela. Elige una colección o explora todos los diseños.
+            </p>
+            <div class="filters" id="filter-buttons" role="group" aria-label="Filtrar diseños por colección">
+              <button class="filter" type="button" data-filter="todas" aria-pressed="true">Todas</button>
+              {collections.map((c) => <button class="filter" type="button" data-filter={c.id} aria-pressed="false">{c.name}</button>)}
+            </div>
+            <p class="caption catalog__count" id="catalog-count" aria-live="polite">Mostrando {products.length} de {products.length} diseños</p>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          {products.map((product) => <ProductCard product={product} />)}
+        </div>
+        <noscript>
+          <p class="lede">Activa JavaScript para filtrar el catálogo, usar el diseñador y armar tu pedido.</p>
+        </noscript>
+      </div>
+    </section>

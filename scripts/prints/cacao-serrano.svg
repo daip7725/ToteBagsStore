@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0 C-80 -55 -112 -185 0 -292 C112 -185 80 -55 0 0 Z" fill="currentColor"/>
+      <path d="M0 -8 L0 -272" stroke="#F8EEDC" stroke-width="7" stroke-linecap="round"/>
+      <path d="M0 -70 L-48 -106 M0 -70 L48 -106 M0 -132 L-54 -170 M0 -132 L54 -170 M0 -194 L-40 -226 M0 -194 L40 -226" stroke="#F8EEDC" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+    <g id="pod">
+      <path d="M0 -190 C74 -118 92 -18 64 68 C40 146 -40 146 -64 68 C-92 -18 -74 -118 0 -190 Z" fill="currentColor"/>
+      <path d="M0 -190 C-74 -118 -92 -18 -64 68 C-40 138 40 138 64 68 C92 -18 74 -118 0 -190 Z" fill="none" stroke="#F8EEDC" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M-22 -162 C-48 -80 -50 8 -28 108 M22 -162 C48 -80 50 8 28 108" fill="none" stroke="#F8EEDC" stroke-width="8" stroke-linecap="round"/>
+      <path d="M4 -190 C0 -210 2 -220 8 -234" fill="none" stroke="#6B452F" stroke-width="14" stroke-linecap="round"/>
+      <path d="M8 -232 C30 -256 62 -254 84 -232 C58 -216 30 -214 8 -232 Z" fill="#234A3D"/>
+    </g>
+    <g id="cutpod">
+      <path d="M0 -132 C72 -82 94 20 60 94 C30 148 -30 148 -60 94 C-94 20 -72 -82 0 -132 Z" fill="#C4603C"/>
+      <path d="M0 -98 C50 -58 64 22 40 78 C20 118 -20 118 -40 78 C-64 22 -50 -58 0 -98 Z" fill="#F8EEDC"/>
+      <ellipse cx="-16" cy="-26" rx="13" ry="21" fill="#6B452F" transform="rotate(-12 -16 -26)"/>
+      <ellipse cx="16" cy="-26" rx="13" ry="21" fill="#6B452F" transform="rotate(12 16 -26)"/>
+      <ellipse cx="-14" cy="28" rx="13" ry="21" fill="#6B452F" transform="rotate(-8 -14 28)"/>
+      <ellipse cx="18" cy="28" rx="13" ry="21" fill="#6B452F" transform="rotate(8 18 28)"/>
+      <path d="M-26 72 Q0 62 26 72" fill="none" stroke="#DDA53C" stroke-width="9" stroke-linecap="round"/>
+      <path d="M6 -130 C2 -150 8 -162 18 -170" fill="none" stroke="#6B452F" stroke-width="11" stroke-linecap="round"/>
+    </g>
+    <g id="flower">
+      <g fill="currentColor">
+        <ellipse cx="0" cy="-42" rx="23" ry="40"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(60)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(120)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(240)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(300)"/>
+      </g>
+      <circle r="20" fill="#DDA53C"/>
+      <circle r="8" fill="#F8EEDC"/>
+    </g>
+    <g id="seed">
+      <g transform="rotate(24)">
+        <ellipse rx="15" ry="24" fill="currentColor"/>
+        <path d="M0 -19 C10 -7 -10 7 0 19" fill="none" stroke="#F8EEDC" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="plus">
+      <rect x="-17" y="-5" width="34" height="10" rx="5" fill="currentColor"/>
+      <rect x="-5" y="-17" width="10" height="34" rx="5" fill="currentColor"/>
+    </g>
+    <circle id="dot" r="9" fill="currentColor"/>
+  </defs>
+
+  <!-- back leaves -->
+  <g transform="translate(520 500) rotate(6) scale(.95)"><use href="#leaf" color="#6B452F"/></g>
+  <g transform="translate(420 620) rotate(-50) scale(1.02)"><use href="#leaf" color="#234A3D"/></g>
+  <g transform="translate(582 620) rotate(48) scale(1)"><use href="#leaf" color="#3E6B57"/></g>
+  <g transform="translate(475 740) rotate(-110) scale(.86)"><use href="#leaf" color="#3E6B57"/></g>
+  <g transform="translate(540 748) rotate(112) scale(.86)"><use href="#leaf" color="#234A3D"/></g>
+
+  <!-- flowers & accents -->
+  <g transform="translate(205 265) rotate(8) scale(.9)"><use href="#flower" color="#C4603C"/></g>
+  <g transform="translate(808 255) rotate(-12) scale(.74)"><use href="#flower" color="#6B452F"/></g>
+  <g transform="translate(166 566) rotate(14) scale(.58)"><use href="#flower" color="#DDA53C"/></g>
+  <g transform="translate(838 560) rotate(-8) scale(.64)"><use href="#flower" color="#C4603C"/></g>
+
+  <!-- cacao pods -->
+  <g transform="translate(238 776) rotate(-36) scale(.82)"><use href="#pod" color="#6B452F"/></g>
+  <g transform="translate(508 520) rotate(-11) scale(1.2)"><use href="#pod" color="#C4603C"/></g>
+  <g transform="translate(762 748) rotate(18) scale(1.02)"><use href="#cutpod"/></g>
+
+  <!-- seeds & marks -->
+  <g color="#6B452F"><use href="#seed" x="332" y="392"/></g>
+  <g color="#C4603C"><use href="#seed" x="672" y="374" transform="rotate(40 672 374)"/></g>
+  <g color="#DDA53C"><use href="#seed" x="328" y="710" transform="rotate(-40 328 710)"/></g>
+  <g color="#C4603C"><use href="#seed" x="656" y="644" transform="rotate(30 656 644)"/></g>
+  <g color="#6B452F"><use href="#seed" x="884" y="682" transform="rotate(-20 884 682)"/></g>
+
+  <g color="#DDA53C"><use href="#plus" x="352" y="288"/></g>
+  <g color="#234A3D"><use href="#plus" x="648" y="288"/></g>
+  <g color="#C4603C"><use href="#plus" x="888" y="422"/></g>
+  <g color="#6B452F"><use href="#plus" x="112" y="444"/></g>
+  <g color="#234A3D"><use href="#plus" x="218" y="918"/></g>
+  <g color="#DDA53C"><use href="#plus" x="500" y="906"/></g>
+  <g color="#C4603C"><use href="#plus" x="886" y="890"/></g>
+
+  <g color="#DDA53C"><use href="#dot" x="456" y="116"/></g>
+  <g color="#C4603C"><use href="#dot" x="692" y="132"/></g>
+  <g color="#234A3D"><use href="#dot" x="120" y="368"/></g>
+  <g color="#6B452F"><use href="#dot" x="896" y="332"/></g>
+  <g color="#C4603C"><use href="#dot" x="394" y="906"/></g>
+  <g color="#234A3D"><use href="#dot" x="698" y="918"/></g>
+</svg>

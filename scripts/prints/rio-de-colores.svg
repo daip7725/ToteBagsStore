@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <g id="fish">
+      <path d="M-72 0 C-36 -44 42 -44 80 0 C42 44 -36 44 -72 0 Z" fill="currentColor"/>
+      <path d="M-68 0 L-118 -38 L-102 0 L-118 38 Z" fill="currentColor"/>
+      <path d="M-14 -33 Q4 0 -14 33" fill="none" stroke="#F8EEDC" stroke-width="7" stroke-linecap="round"/>
+      <path d="M18 -30 Q34 0 18 30" fill="none" stroke="#F8EEDC" stroke-width="6" stroke-linecap="round" opacity=".72"/>
+      <path d="M-6 -33 Q10 -60 32 -36 Z" fill="#1F2723"/>
+      <circle cx="46" cy="-9" r="9" fill="#F8EEDC"/>
+      <circle cx="48" cy="-9" r="4" fill="#1F2723"/>
+    </g>
+    <g id="bird">
+      <path d="M-30 0 Q-15 -24 0 0 Q15 -24 30 0" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle id="bubble" r="9" fill="none" stroke="#F8EEDC" stroke-width="6"/>
+    <circle id="dot" r="7" fill="currentColor"/>
+  </defs>
+
+  <!-- sky -->
+  <circle cx="195" cy="205" r="92" fill="#DDA53C"/>
+  <circle cx="195" cy="205" r="112" fill="none" stroke="#C4603C" stroke-width="9"/>
+  <circle cx="195" cy="205" r="60" fill="none" stroke="#F8EEDC" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round"/>
+  <g transform="translate(676 186) scale(1.15)"><use href="#bird" color="#6B452F"/></g>
+  <g transform="translate(760 132) scale(.85)"><use href="#bird" color="#C4603C"/></g>
+  <g transform="translate(582 126) scale(.7)"><use href="#bird" color="#C4603C"/></g>
+  <g transform="translate(856 226) scale(.62)"><use href="#bird" color="#6B452F"/></g>
+
+  <!-- river bands -->
+  <path d="M10 406 C160 362 296 448 492 408 C690 368 826 446 990 402 L990 1000 L10 1000 Z" fill="#234A3D"/>
+  <path d="M10 522 C164 478 322 560 520 518 C720 476 842 556 990 510 L990 1000 L10 1000 Z" fill="#C4603C"/>
+  <path d="M10 638 C180 592 330 676 540 632 C742 590 860 666 990 620 L990 1000 L10 1000 Z" fill="#DDA53C"/>
+  <path d="M10 756 C172 712 332 792 542 750 C750 708 872 784 990 738 L990 1000 L10 1000 Z" fill="#6B452F"/>
+  <path d="M10 876 C176 838 342 910 542 870 C744 830 870 900 990 858 L990 1000 L10 1000 Z" fill="#3E6B57"/>
+
+  <!-- water lines -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M40 448 C150 418 260 472 390 444" stroke="#F8EEDC" stroke-width="7" opacity=".55"/>
+    <path d="M430 470 C570 440 700 482 850 446" stroke="#DDA53C" stroke-width="7" opacity=".8"/>
+    <path d="M60 566 C190 532 310 580 450 552" stroke="#F8EEDC" stroke-width="7" opacity=".55"/>
+    <path d="M560 558 C680 530 810 578 940 548" stroke="#F8EEDC" stroke-width="7" opacity=".45"/>
+    <path d="M70 684 C200 650 330 694 500 666" stroke="#6B452F" stroke-width="7" opacity=".65"/>
+    <path d="M570 678 C700 650 820 696 935 668" stroke="#234A3D" stroke-width="7" opacity=".7"/>
+    <path d="M60 802 C200 766 330 810 470 786" stroke="#F8EEDC" stroke-width="7" opacity=".5"/>
+    <path d="M600 790 C720 764 840 806 940 778" stroke="#DDA53C" stroke-width="7" opacity=".9"/>
+    <path d="M70 922 C200 892 340 932 480 904" stroke="#F8EEDC" stroke-width="7" opacity=".45"/>
+    <path d="M600 912 C720 886 840 926 940 900" stroke="#F8EEDC" stroke-width="7" opacity=".4"/>
+  </g>
+
+  <!-- fish -->
+  <g transform="translate(250 464) rotate(-4) scale(.8)"><use href="#fish" color="#DDA53C"/></g>
+  <g transform="translate(648 460) rotate(5) scale(.62)"><use href="#fish" color="#C4603C"/></g>
+
+  <g transform="translate(438 582) rotate(3) scale(.78)"><use href="#fish" color="#234A3D"/></g>
+  <g transform="translate(790 580) rotate(-5) scale(.64)"><use href="#fish" color="#DDA53C"/></g>
+
+  <g transform="translate(255 696) rotate(-5) scale(.72)"><use href="#fish" color="#C4603C"/></g>
+  <g transform="translate(692 698) rotate(3) scale(.8)"><use href="#fish" color="#234A3D"/></g>
+
+  <g transform="translate(190 818) rotate(-3) scale(.6)"><use href="#fish" color="#3E6B57"/></g>
+  <g transform="translate(510 818) rotate(3) scale(.8)"><use href="#fish" color="#C4603C"/></g>
+  <g transform="translate(806 814) rotate(-4) scale(.6)"><use href="#fish" color="#DDA53C"/></g>
+
+  <g transform="translate(340 936) rotate(-3) scale(.64)"><use href="#fish" color="#DDA53C"/></g>
+  <g transform="translate(712 934) rotate(4) scale(.6)"><use href="#fish" color="#C4603C"/></g>
+
+  <!-- bubbles & dots -->
+  <g opacity=".8">
+    <use href="#bubble" x="376" y="430"/>
+    <use href="#bubble" x="404" y="420"/>
+    <use href="#bubble" x="722" y="446"/>
+    <use href="#bubble" x="598" y="574"/>
+    <use href="#bubble" x="892" y="600"/>
+    <use href="#bubble" x="118" y="690"/>
+    <use href="#bubble" x="432" y="712"/>
+    <use href="#bubble" x="252" y="838"/>
+    <use href="#bubble" x="648" y="842"/>
+    <use href="#bubble" x="612" y="936"/>
+  </g>
+  <g opacity=".85">
+    <circle cx="372" cy="644" r="8" fill="#6B452F"/>
+    <circle cx="884" cy="688" r="8" fill="#234A3D"/>
+    <circle cx="112" cy="822" r="8" fill="#DDA53C"/>
+    <circle cx="900" cy="940" r="8" fill="#DDA53C"/>
+  </g>
+
+  <!-- reeds left -->
+  <path d="M88 930 C80 826 94 720 84 598" fill="none" stroke="#234A3D" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="84" cy="586" rx="16" ry="48" fill="#6B452F"/>
+  <path d="M86 886 C48 826 40 760 48 696 C74 746 86 814 86 886 Z" fill="#DDA53C"/>
+  <path d="M88 854 C118 802 132 752 136 700 C112 744 94 794 88 854 Z" fill="#234A3D"/>
+
+  <!-- reeds right -->
+  <path d="M916 930 C924 826 910 720 920 598" fill="none" stroke="#234A3D" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="920" cy="586" rx="16" ry="48" fill="#6B452F"/>
+  <path d="M918 886 C956 826 964 760 956 696 C930 746 918 814 918 886 Z" fill="#234A3D"/>
+  <path d="M916 854 C886 802 872 752 868 700 C892 744 910 794 916 854 Z" fill="#DDA53C"/>
+</svg>

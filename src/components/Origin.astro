@@ -1,0 +1,42 @@
+---
+import { products, collections, colors, sizes, doorImage, bagImage, designImage, asset } from "../data/catalog.js";
+---
+<!-- ORIGEN -->
+    <section class="section origin" id="origen" aria-labelledby="origin-title">
+      <div class="container origin__grid">
+        <div class="origin__copy">
+          <p class="kicker">03 — Origen</p>
+          <h2 class="display" id="origin-title">Hecho en Colombia, con materiales colombianos.</h2>
+          <p class="lede origin__text">
+            Cada ToteBag se diseña y se confecciona en Colombia con materiales colombianos. Los estampados nacen de un catálogo propio, inspirado en lo que nos rodea: el café, el cacao, la palma de cera, los ríos y la fiesta.
+          </p>
+          <p class="lede origin__text">
+            Y si prefieres contar tu propia historia, el diseñador está abierto: sube tu ilustración y nosotros la llevamos a la lona.
+          </p>
+
+          <dl class="origin__facts">
+            <div>
+              <dt class="kicker">Diseño</dt>
+              <dd>Colombia</dd>
+            </div>
+            <div>
+              <dt class="kicker">Confección</dt>
+              <dd>Colombia</dd>
+            </div>
+            <div>
+              <dt class="kicker">Materiales</dt>
+              <dd>Colombianos</dd>
+            </div>
+          </dl>
+
+          <p class="origin__contact">
+            ¿Tienes dudas o quieres hacer un pedido? <a class="inline-link" id="origin-whatsapp" href="#colecciones">Escríbenos por WhatsApp</a>.
+          </p>
+        </div>
+
+        <figure class="origin__media">
+          <img src={asset("img/origen.jpg")} alt="Manos trabajando sobre los hilos de un telar de pie, iluminadas por una luz cálida." width="1000" height="1250" loading="lazy" decoding="async">
+          <figcaption class="caption">Telar de pie. Fotografía de ejemplo: Pexels.</figcaption>
+        </figure>
+      </div>
+    </section>

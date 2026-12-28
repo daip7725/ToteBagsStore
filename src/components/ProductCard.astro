@@ -1,0 +1,21 @@
+---
+import ToteVisual from "./ToteVisual.astro";
+import { colors, sizes, collections, money } from "../data/catalog.js";
+const { product } = Astro.props;
+const collection = collections.find((c) => c.id === product.collection);
+const color = colors.find((c) => c.id === product.defaultColor) ?? colors[0];
+const min = Math.min(...sizes.map((s) => s.price));
+---
+<article class="product-card" data-card={product.collection}>
+  <div class="product-card__media"><ToteVisual product={product} color={color.hex} lazy /></div>
+  <div class="product-card__body">
+    <p class="product-card__meta"><span class="badge">{collection.name}</span><span class="caption">{sizes.length} tallas · {colors.length} colores</span></p>
+    <h3 class="product-card__title">{product.name}</h3>
+    <p class="product-card__desc">{product.description}</p>
+    <div class="product-card__bottom">
+      <p class="product-card__price">Desde {money(min)}</p>
+      <span class="product-card__cta">Elegir talla y color <span aria-hidden="true">→</span></span>
+    </div>
+  </div>
+  <button class="product-card__hit" type="button" data-product={product.id} aria-label={`Elegir talla y color de ${product.name}`}></button>
+</article>

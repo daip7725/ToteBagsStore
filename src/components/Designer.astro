@@ -1,0 +1,157 @@
+<!-- DISEÑADOR -->
+    <section class="section designer-section" id="disena" aria-labelledby="designer-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <p class="kicker">02 — A medida</p>
+            <h2 class="display" id="designer-title">Diseña tu propia ToteBag</h2>
+          </div>
+          <div class="section-head__aside">
+            <p class="lede">
+              Sube una ilustración con fondo transparente o claro (<span id="upload-limit-copy">PNG, JPG o WEBP, hasta 5 MB</span>), ajusta su tamaño y posición, y añade un estampado al reverso si quieres. Elige color y talla antes de añadirla al carrito.
+            </p>
+          </div>
+        </div>
+
+        <div class="designer">
+          <div class="designer__preview">
+            <div class="designer__stage">
+              <div class="designer__stage-bar">
+                <p class="stage-badge" id="stage-badge">Vista previa</p>
+                <div class="stage-tabs" id="stage-tabs" role="group" aria-label="Lado del bolso" hidden>
+                  <button class="stage-tab" type="button" data-side="front" aria-pressed="true">Frente</button>
+                  <button class="stage-tab" type="button" data-side="back" aria-pressed="false">Reverso</button>
+                </div>
+              </div>
+              <div class="preview-bag" id="preview-bag" data-size="mediana" style="--bag:#e8ddca;--bag-shade:#cfc1a7">
+                <svg class="bag-art" id="preview-art" viewBox="0 0 400 500" role="group" aria-label="Vista previa del bolso: lona Lino, talla Mediana, sin diseño.">
+                  <defs>
+                    <clipPath id="preview-clip">
+                      <rect x="100" y="206" width="200" height="200" rx="6"/>
+                    </clipPath>
+                  </defs>
+                  <path d="M146 152 C140 62 260 62 254 152" fill="none" stroke="var(--bag-shade)" stroke-width="30"/>
+                  <path d="M128 152 C120 26 280 26 272 152" fill="none" stroke="var(--bag)" stroke-width="34"/>
+                  <path d="M128 152 C120 26 280 26 272 152" fill="none" stroke="rgba(20,20,19,.24)" stroke-width="1.6" stroke-dasharray="5 6"/>
+                  <path d="M58 150 H342 L356 446 Q356 462 340 462 H60 Q44 462 44 446 Z" fill="var(--bag)"/>
+                  <path d="M336 150 H342 L356 446 Q356 462 340 462 L330 455 L320 150 Z" fill="var(--bag-shade)" opacity=".55"/>
+                  <path d="M46 432 Q200 444 354 432 L356 446 Q356 462 340 462 H60 Q44 462 44 446 Z" fill="var(--bag-shade)" opacity=".5"/>
+                  <path d="M72 164 L62 440 M328 164 L338 440" fill="none" stroke="var(--bag-shade)" stroke-width="1.6" opacity=".9"/>
+                  <rect x="58" y="150" width="284" height="16" fill="var(--bag-shade)" opacity=".42"/>
+                  <path d="M64 160 H336" fill="none" stroke="rgba(20,20,19,.26)" stroke-width="1.5" stroke-dasharray="6 5"/>
+                  <g id="preview-empty">
+                    <rect x="100" y="206" width="200" height="200" rx="10" fill="rgba(250,249,245,.3)" stroke="rgba(20,20,19,.38)" stroke-width="2" stroke-dasharray="7 8"/>
+                    <path d="M200 282 V322 M180 302 H220" stroke="rgba(20,20,19,.55)" stroke-width="3" stroke-linecap="round"/>
+                    <text x="200" y="358" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="rgba(20,20,19,.6)">TU DISEÑO</text>
+                  </g>
+                  <g id="preview-layer" class="preview-layer" role="group" tabindex="-1" aria-label="Diseño sobre el bolso" aria-describedby="adjust-hint" visibility="hidden">
+                    <image id="preview-image" x="128" y="234" width="144" height="144" preserveAspectRatio="xMidYMid meet" clip-path="url(#preview-clip)" style="mix-blend-mode:multiply"/>
+                    <rect id="preview-frame" class="preview-layer__frame" x="128" y="234" width="144" height="144" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4" vector-effect="non-scaling-stroke" clip-path="url(#preview-clip)"/>
+                    <g id="preview-resize" class="preview-resize" transform="translate(272 378)">
+                      <circle r="20" fill="transparent"/>
+                      <circle class="preview-resize__dot" r="7" fill="#faf9f5" stroke="#141413" stroke-width="1.8"/>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+              <p class="designer__stage-meta" id="preview-size-label">Mediana · 42 × 46 cm</p>
+            </div>
+            <div class="designer__adjust" id="designer-adjust" hidden>
+              <div class="designer__adjust-head">
+                <p class="designer__adjust-title" id="adjust-title">Ajusta el diseño del frente</p>
+                <button class="text-btn" id="design-reset" type="button">Restablecer</button>
+              </div>
+              <div class="designer__adjust-row">
+                <label for="design-scale">Tamaño</label>
+                <input class="range" id="design-scale" type="range" min="30" max="100" step="1" value="72">
+                <output for="design-scale" id="design-scale-value">72 %</output>
+              </div>
+              <p class="caption designer__adjust-hint" id="adjust-hint">Arrastra el diseño sobre el bolso para moverlo y usa el tirador para cambiar su tamaño. Con teclado: flechas para mover, + y − para el tamaño.</p>
+            </div>
+            <p class="caption designer__disclaimer">
+              Vista previa referencial: el color puede variar según tu pantalla. El archivo final se envía por WhatsApp.
+            </p>
+          </div>
+
+          <form class="designer__panel" id="designer-form" novalidate>
+            <fieldset class="field">
+              <legend class="field__legend"><span class="field__num">01</span> Sube tu diseño</legend>
+              <button class="dropzone" id="dropzone" type="button" aria-describedby="upload-hint">
+                <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+                  <path d="M15 20V5M9 11l6-6 6 6M4 20v3a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="dropzone__title">Arrastra tu diseño aquí o haz clic para elegirlo</span>
+                <span class="dropzone__hint" id="upload-hint">PNG, JPG o WEBP · máx. 5 MB</span>
+              </button>
+              <input class="sr-only" id="design-file" type="file" accept="image/png,image/jpeg,image/webp" tabindex="-1" aria-hidden="true">
+
+              <div class="file-card" id="file-card" hidden>
+                <img class="file-card__thumb" id="file-thumb" alt="" width="56" height="56">
+                <div class="file-card__meta">
+                  <strong class="file-card__name" id="file-name"></strong>
+                  <span class="caption" id="file-meta"></span>
+                </div>
+                <div class="file-card__actions">
+                  <button class="text-btn" id="file-change" type="button">Cambiar</button>
+                  <button class="text-btn" id="file-remove" type="button">Quitar</button>
+                </div>
+              </div>
+
+              <p class="field__hint">Los fondos transparentes o claros se integran mejor a la lona.</p>
+              <p class="field__error" id="upload-error" role="alert" hidden></p>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field__legend"><span class="field__num">02</span> Color de la lona</legend>
+              <div class="swatches" id="designer-colors"></div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field__legend"><span class="field__num">03</span> Talla</legend>
+              <div class="size-options" id="designer-sizes"></div>
+            </fieldset>
+
+            <fieldset class="field reverse-field">
+              <legend class="field__legend"><span class="field__num">04</span> Estampado al reverso</legend>
+              <label class="reverse-toggle" for="designer-back-toggle">
+                <input class="reverse-toggle__input" type="checkbox" id="designer-back-toggle" aria-describedby="reverse-cost-copy reverse-hint">
+                <span class="reverse-toggle__box" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="reverse-toggle__text">
+                  <span class="reverse-toggle__title">Añadir un diseño al otro lado</span>
+                  <span class="caption" id="reverse-cost-copy">+ $15.000 COP por bolso</span>
+                  <span class="caption" id="reverse-hint">Sube primero tu diseño del frente para activar el reverso.</span>
+                </span>
+              </label>
+              <div class="reverse-detail" id="reverse-detail" hidden>
+                <div class="file-card file-card--nested">
+                  <img class="file-card__thumb" id="back-thumb" alt="" width="56" height="56">
+                  <div class="file-card__meta">
+                    <strong class="file-card__name" id="back-name"></strong>
+                    <span class="caption" id="back-meta"></span>
+                  </div>
+                  <div class="file-card__actions">
+                    <button class="text-btn" id="back-change" type="button">Subir otro diseño</button>
+                    <button class="text-btn" id="back-reset" type="button" hidden>Usar el del frente</button>
+                  </div>
+                </div>
+                <input class="sr-only" id="back-file" type="file" accept="image/png,image/jpeg,image/webp" tabindex="-1" aria-hidden="true">
+                <p class="field__hint">El reverso usa el mismo diseño del frente por defecto; puedes subir otro archivo y ajustar tamaño y posición de cada lado por separado.</p>
+                <p class="field__error" id="back-upload-error" role="alert" hidden></p>
+              </div>
+            </fieldset>
+
+            <div class="designer__actions">
+              <div class="designer__summary">
+                <span class="caption" id="designer-summary">Mediana · Lino</span>
+                <strong class="designer__price" id="designer-price">$94.900 COP</strong>
+                <span class="caption designer__price-note" id="designer-price-note" hidden></span>
+              </div>
+              <button class="btn btn-ink designer__submit" id="designer-add" type="submit">Añadir al carrito</button>
+            </div>
+            <p class="caption designer__fineprint">Total en pesos colombianos (COP). Podrás ajustar cantidades en el carrito.</p>
+          </form>
+        </div>
+      </div>
+    </section>

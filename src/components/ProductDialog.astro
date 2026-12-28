@@ -1,0 +1,60 @@
+---
+import { products, collections, colors, sizes, doorImage, bagImage, designImage, asset } from "../data/catalog.js";
+const first = products[0].collection;
+---
+<!-- FICHA DE PRODUCTO -->
+  <dialog class="modal product-modal" id="product-dialog" aria-labelledby="pd-title">
+    <button class="modal__close" type="button" data-close="product-dialog" aria-label="Cerrar ficha de producto">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 2l12 12M14 2L2 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <div class="product-modal__layout">
+      <div class="product-modal__media">
+        <div class="tote-visual tote-visual--modal" id="pd-visual" role="img" style={`--bag:#e8ddca;--tote-mask:url('${bagImage(first)}')`} aria-label="ToteBag Tinto de Origen en lona color Lino.">
+          <img class="tote-visual__door" id="pd-door" src={doorImage(first)} alt="" width="1200" height="1500" decoding="async">
+          <img class="tote-visual__base" id="pd-base" src={bagImage(first)} alt="" width="1200" height="1500" decoding="async">
+          <span class="tote-visual__tint" aria-hidden="true"></span>
+          <img class="tote-visual__design" id="pd-design" src={designImage(products[0])} alt="" width="1200" height="1500" decoding="async">
+        </div>
+      </div>
+      <div class="product-modal__info">
+        <form id="product-form" novalidate>
+          <p class="kicker" id="pd-collection">Cosecha</p>
+          <h2 class="product-modal__title" id="pd-title">Tinto de Origen</h2>
+          <p class="lede product-modal__desc" id="pd-desc"></p>
+
+          <p class="product-modal__price">
+            <span class="caption">Precio unitario</span>
+            <strong id="pd-price">$94.900 COP</strong>
+          </p>
+
+          <fieldset class="field">
+            <legend class="field__legend">Color de la lona</legend>
+            <div class="swatches" id="pd-colors"></div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend class="field__legend">Talla</legend>
+            <div class="size-options" id="pd-sizes"></div>
+          </fieldset>
+
+          <div class="pd-row">
+            <div class="pd-qty">
+              <span class="field__legend" id="pd-qty-label">Cantidad</span>
+              <div class="stepper" role="group" aria-labelledby="pd-qty-label">
+                <button class="stepper__btn" type="button" data-pd-step="-1" aria-label="Quitar una unidad">−</button>
+                <span class="stepper__value" id="pd-qty" aria-live="polite">1</span>
+                <button class="stepper__btn" type="button" data-pd-step="1" aria-label="Añadir una unidad">+</button>
+              </div>
+            </div>
+            <p class="pd-total">
+              <span class="caption">Total</span>
+              <strong id="pd-total">$94.900 COP</strong>
+            </p>
+          </div>
+
+          <button class="btn btn-ink btn-block" id="pd-submit" type="submit">Añadir al carrito</button>
+          <p class="caption product-modal__hint">Elige talla y color antes de añadir. Podrás cambiar cantidades en el carrito.</p>
+        </form>
+      </div>
+    </div>
+  </dialog>

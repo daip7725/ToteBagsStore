@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <g id="feather">
+      <path d="M0 0 C-46 -56 -50 -166 0 -248 C50 -166 46 -56 0 0 Z" fill="currentColor"/>
+      <path d="M0 -18 L0 -224" stroke="#F8EEDC" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0 C-54 -42 -78 -124 0 -196 C78 -124 54 -42 0 0 Z" fill="currentColor"/>
+      <path d="M0 -10 L0 -180 M0 -62 L-38 -92 M0 -62 L38 -92 M0 -112 L-38 -142 M0 -112 L38 -142" fill="none" stroke="#F8EEDC" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="flower">
+      <g fill="currentColor">
+        <ellipse cx="0" cy="-42" rx="23" ry="40"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(60)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(120)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(240)"/>
+        <ellipse cx="0" cy="-42" rx="23" ry="40" transform="rotate(300)"/>
+      </g>
+      <circle r="21" fill="#DDA53C"/>
+      <circle r="8" fill="#1F2723"/>
+    </g>
+    <g id="spark">
+      <path d="M0 -18 Q3 -3 18 0 Q3 3 0 18 Q-3 3 -18 0 Q-3 -3 0 -18 Z" fill="currentColor"/>
+    </g>
+    <circle id="dot" r="8" fill="currentColor"/>
+  </defs>
+
+  <!-- sun -->
+  <circle cx="648" cy="270" r="188" fill="#E6B04A"/>
+  <circle cx="648" cy="270" r="211" fill="none" stroke="#C4603C" stroke-width="9" stroke-dasharray="3 20" stroke-linecap="round"/>
+
+  <!-- foliage behind -->
+  <g transform="translate(172 372) rotate(-20) scale(.9)"><use href="#leaf" color="#234A3D"/></g>
+  <g transform="translate(252 888) rotate(-38) scale(1.12)"><use href="#leaf" color="#234A3D"/></g>
+  <g transform="translate(302 892) rotate(32) scale(.96)"><use href="#leaf" color="#6B452F"/></g>
+  <g transform="translate(906 892) rotate(14) scale(1.02)"><use href="#leaf" color="#234A3D"/></g>
+  <g transform="translate(862 892) rotate(-34) scale(1.02)"><use href="#leaf" color="#3E6B57"/></g>
+  <g transform="translate(756 846) rotate(46) scale(.82)"><use href="#leaf" color="#6B452F"/></g>
+
+  <!-- tail feathers -->
+  <g transform="translate(446 540)">
+    <g transform="rotate(-152) scale(1.12)"><use href="#feather" color="#234A3D"/></g>
+    <g transform="rotate(-136) scale(.98)"><use href="#feather" color="#C4603C"/></g>
+    <g transform="rotate(-119) scale(.78)"><use href="#feather" color="#DDA53C"/></g>
+  </g>
+
+  <!-- upper wing -->
+  <g transform="translate(512 438)">
+    <g transform="rotate(-74) scale(.88)"><use href="#feather" color="#234A3D"/></g>
+    <g transform="rotate(-54) scale(1.02)"><use href="#feather" color="#C4603C"/></g>
+    <g transform="rotate(-34) scale(1.08)"><use href="#feather" color="#DDA53C"/></g>
+    <g transform="rotate(-14) scale(1.0)"><use href="#feather" color="#F8EEDC"/></g>
+    <g transform="rotate(6) scale(.86)"><use href="#feather" color="#3E6B57"/></g>
+  </g>
+
+  <!-- body -->
+  <path d="M410 566 C452 520 520 460 606 420 C650 398 688 392 710 414 C728 434 724 472 700 496 C658 538 590 570 528 588 C482 602 436 598 410 584 Z" fill="#234A3D"/>
+  <path d="M472 574 C526 564 594 536 646 494 C642 524 608 558 558 580 C526 592 490 592 472 574 Z" fill="#F8EEDC"/>
+  <path d="M684 452 C700 446 714 432 720 414 C700 422 684 438 672 458 Z" fill="#C4603C"/>
+  <circle cx="686" cy="428" r="41" fill="#234A3D"/>
+  <!-- beak -->
+  <path d="M718 409 L723 433 L874 383 L720 404 Z" fill="#1F2723"/>
+
+  <!-- near wing -->
+  <g transform="translate(590 472)">
+    <g transform="rotate(-102) scale(.94)"><use href="#feather" color="#DDA53C"/></g>
+    <g transform="rotate(-125) scale(1.0)"><use href="#feather" color="#234A3D"/></g>
+    <g transform="rotate(-149) scale(.88)"><use href="#feather" color="#C4603C"/></g>
+    <g transform="rotate(-168) scale(.7)"><use href="#feather" color="#F8EEDC"/></g>
+  </g>
+
+  <!-- eye -->
+  <circle cx="702" cy="420" r="11" fill="#F8EEDC"/>
+  <circle cx="705" cy="420" r="5" fill="#1F2723"/>
+
+  <!-- flowers -->
+  <g transform="translate(872 384) rotate(8) scale(1.07)"><use href="#flower" color="#C4603C"/></g>
+  <g transform="translate(814 804) rotate(-10) scale(1.0)"><use href="#flower" color="#C4603C"/></g>
+  <g transform="translate(734 758) rotate(14) scale(.62)"><use href="#flower" color="#DDA53C"/></g>
+  <g transform="translate(214 250) rotate(-8) scale(.6)"><use href="#flower" color="#DDA53C"/></g>
+
+  <!-- sparkles & pollen -->
+  <g color="#F8EEDC"><use href="#spark" x="300" y="218" transform="scale(1.2)"/></g>
+  <g color="#F8EEDC"><use href="#spark" x="816" y="208"/></g>
+  <g color="#DDA53C"><use href="#spark" x="922" y="592"/></g>
+  <g color="#C4603C"><use href="#spark" x="328" y="918" transform="scale(.8)"/></g>
+  <g color="#DDA53C"><use href="#dot" x="330" y="152"/></g>
+  <g color="#C4603C"><use href="#dot" x="566" y="146"/></g>
+  <g color="#F8EEDC"><use href="#dot" x="790" y="552"/></g>
+  <g color="#DDA53C"><use href="#dot" x="934" y="520"/></g>
+  <g color="#234A3D"><use href="#dot" x="680" y="912"/></g>
+  <g color="#C4603C"><use href="#dot" x="120" y="606"/></g>
+  <g color="#DDA53C"><use href="#dot" x="162" y="800"/></g>
+</svg>

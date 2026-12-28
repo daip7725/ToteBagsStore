@@ -1,0 +1,80 @@
+---
+import { products, collections, colors, sizes, doorImage, bagImage, designImage, asset } from "../data/catalog.js";
+import ToteVisual from "./ToteVisual.astro";
+// Diseños destacados de la portada, con su color de lona en la portada.
+const hero = [["cacao-serrano", "#8f9271"], ["palma-de-cera", "#cdb89a"], ["cumbia-eterna", "#bc6e50"]];
+const featured = hero.map(([id, color]) => ({ product: products.find((p) => p.id === id), color }));
+---
+<!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="kicker">ToteBags · Hecho en Colombia</p>
+            <h1 class="hero__title" id="hero-title">
+              Tu historia va al hombro. Tu bolso es <a class="inline-link" href="#origen">colombiano</a>.
+            </h1>
+          </div>
+          <div class="hero__side">
+            <p class="lede hero__lead">
+              Tote bags diseñadas y confeccionadas en Colombia con materiales colombianos. Elige un diseño de nuestras colecciones o <a class="inline-link" href="#disena">estampa el tuyo propio en la lona</a>.
+            </p>
+            <p class="caption hero__meta">{products.length} diseños · {colors.length} colores de lona · {sizes.length} tallas</p>
+          </div>
+        </div>
+
+        <div class="hero__access">
+          <a class="access-card access-card--manilla" href="#colecciones">
+            <div class="access-card__body">
+              <p class="kicker">Catálogo · {products.length} diseños</p>
+              <h2 class="access-card__title">Colecciones disponibles</h2>
+              <p class="access-card__text">
+                Café, cacao, palma de cera, colibríes, río y fiesta: seis diseños originales listos para elegir talla y color.
+              </p>
+            </div>
+            <div class="access-card__thumbs" aria-hidden="true">
+              {featured.map(({ product, color }) => <ToteVisual product={product} color={color} />)}
+            </div>
+            <span class="access-card__cta">Explorar colecciones
+              <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true" focusable="false"><path d="M1 6h15M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+
+          <a class="access-card access-card--oat" href="#disena">
+            <div class="access-card__body">
+              <p class="kicker">A medida</p>
+              <h2 class="access-card__title">Diseña tu propia ToteBag</h2>
+              <p class="access-card__text">
+                Sube tu ilustración, ajústala de tamaño y posición, y añade un estampado al reverso si quieres.
+              </p>
+            </div>
+            <div class="access-card__mock" aria-hidden="true">
+              <svg class="bag-art" viewBox="0 0 400 500" style="--bag:#cdb89a;--bag-shade:#b39c7c" focusable="false">
+                <path d="M146 152 C140 62 260 62 254 152" fill="none" stroke="var(--bag-shade)" stroke-width="30"/>
+                <path d="M128 152 C120 26 280 26 272 152" fill="none" stroke="var(--bag)" stroke-width="34"/>
+                <path d="M128 152 C120 26 280 26 272 152" fill="none" stroke="rgba(20,20,19,.24)" stroke-width="1.6" stroke-dasharray="5 6"/>
+                <path d="M58 150 H342 L356 446 Q356 462 340 462 H60 Q44 462 44 446 Z" fill="var(--bag)"/>
+                <path d="M336 150 H342 L356 446 Q356 462 340 462 L330 455 L320 150 Z" fill="var(--bag-shade)" opacity=".55"/>
+                <path d="M46 432 Q200 444 354 432 L356 446 Q356 462 340 462 H60 Q44 462 44 446 Z" fill="var(--bag-shade)" opacity=".5"/>
+                <path d="M72 164 L62 440 M328 164 L338 440" fill="none" stroke="var(--bag-shade)" stroke-width="1.6" opacity=".9"/>
+                <rect x="58" y="150" width="284" height="16" fill="var(--bag-shade)" opacity=".42"/>
+                <path d="M64 160 H336" fill="none" stroke="rgba(20,20,19,.26)" stroke-width="1.5" stroke-dasharray="6 5"/>
+                <rect x="100" y="206" width="200" height="200" rx="10" fill="rgba(250,249,245,.34)" stroke="rgba(20,20,19,.4)" stroke-width="2" stroke-dasharray="7 8"/>
+                <path d="M200 278 V318 M180 298 H220" stroke="rgba(20,20,19,.55)" stroke-width="3" stroke-linecap="round"/>
+                <text x="200" y="352" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="rgba(20,20,19,.6)">TU DISEÑO</text>
+              </svg>
+              <div class="mock-dots">
+                <span style="--swatch:#e8ddca"></span>
+                <span style="--swatch:#cdb89a"></span>
+                <span style="--swatch:#8f9271"></span>
+                <span style="--swatch:#bc6e50"></span>
+                <span style="--swatch:#1f1f1d"></span>
+              </div>
+            </div>
+            <span class="access-card__cta">Abrir el diseñador
+              <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true" focusable="false"><path d="M1 6h15M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>

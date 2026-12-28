@@ -1,0 +1,29 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Hero from "../components/Hero.astro";
+import Catalog from "../components/Catalog.astro";
+import Designer from "../components/Designer.astro";
+import Origin from "../components/Origin.astro";
+import Footer from "../components/Footer.astro";
+import ProductDialog from "../components/ProductDialog.astro";
+import CartDrawer from "../components/CartDrawer.astro";
+---
+<Layout title="ToteBags — Tote bags hechas en Colombia" description="Tote bags diseñadas y confeccionadas en Colombia con materiales colombianos. Descubre nuestras colecciones o diseña tu propia ToteBag.">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <Header />
+  <main id="contenido" tabindex="-1">
+    <Hero />
+    <Catalog />
+    <Designer />
+    <Origin />
+  </main>
+  <Footer />
+  <ProductDialog />
+  <CartDrawer />
+  <div class="sr-only" id="live-region" role="status" aria-live="polite" aria-atomic="true"></div>
+</Layout>
+
+<script>
+  import "../scripts/app.js";
+</script>
